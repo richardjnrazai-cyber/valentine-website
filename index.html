@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Valentine Adesuwa ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    text-align: center;
+    color: white;
+    overflow-x: hidden;
+}
+
+.container {
+    padding: 60px 20px;
+}
+
+h1 {
+    font-size: 2.8em;
+}
+
+.message {
+    max-width: 800px;
+    margin: 20px auto;
+    font-size: 1.3em;
+    line-height: 1.8em;
+}
+
+button {
+    margin-top: 30px;
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 30px;
+    background-color: white;
+    color: #ff4d6d;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #ffe3ec;
+    transform: scale(1.05);
+}
+
+/* falling flowers */
+.flower {
+    position: fixed;
+    top: -50px;
+    font-size: 24px;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Happy Valentine's Day My Beautiful Adesuwa 🌸❤️</h1>
+
+<div class="message">
+My dearest Adesuwa,<br><br>
+
+From the moment you came into my life, you filled it with warmth, joy, and a love I never knew I needed.  
+You are my peace, my happiness, and the most beautiful part of my world. 💕<br><br>
+
+I love you deeply and completely.  
+I cannot wait to spend the rest of our lives together — building dreams, sharing laughter, growing stronger, and choosing each other every single day.<br><br>
+
+You are my today, my tomorrow, and my forever.<br><br>
+
+Happy Valentine’s Day, my love.<br>
+Forever yours,<br>
+Richard ❤️
+</div>
+
+<button onclick="showLove()">Click For My Heart 💌</button>
+
+</div>
+
+<script>
+function showLove() {
+  alert("Adesuwa, I choose you today, tomorrow and forever. I love you ❤️ - Richard");
+}
+
+function createFlower() {
+  const flower = document.createElement("div");
+  flower.className = "flower";
+  flower.innerHTML = "🌸";
+  flower.style.left = Math.random() * 100 + "vw";
+  flower.style.animationDuration = (Math.random() * 3 + 5) + "s";
+  document.body.appendChild(flower);
+
+  setTimeout(() => {
+    flower.remove();
+  }, 8000);
+}
+
+setInterval(createFlower, 600);
+</script>
+
+</body>
+</html>
